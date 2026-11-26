@@ -74,6 +74,11 @@ class Measurement
         return $this;
     }
 
+    public function getFahrenheit(): float
+    {
+        return (float) $this->getCelsius() * 9 / 5 + 32;
+    }
+
     public function getHumidity(): ?int
     {
         return $this->humidity;
